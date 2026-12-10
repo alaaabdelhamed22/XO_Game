@@ -1,0 +1,16 @@
+class Car : 
+    def __init__(self,brand,model,year) :
+     self.brand = brand 
+     self.model = model 
+     self.year = year 
+    def display_info(self) :
+       print(f"The Car Brand is : {self.brand}")
+       print(f"The Car Model is : {self.model}")
+       print(f"The Car Year is : {self.year}")
+
+car1 = Car("KIa", "shswh",2018)    
+car2= Car("BMW", "shsh",2008) 
+car1.display_info()
+car2.display_info()
+      
+ 
